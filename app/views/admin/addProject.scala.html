@@ -1,0 +1,30 @@
+@()
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Project - Admin</title>
+    <link rel="stylesheet" href="@routes.Assets.versioned(" css/style.css")">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Add New Project</h2>
+        <!-- Error messages will be handled by controller redirects -->
+        <form action="@routes.ProjectController.addProject()" method="post" class="contact-form">
+            <input type="text" name="name" placeholder="Project Name" required>
+            <input type="text" name="tech" placeholder="Technologies Used" required>
+            <textarea name="description" placeholder="Project Description" required></textarea>
+            <input type="text" name="image" placeholder="Image Path (optional)">
+            <input type="url" name="github" placeholder="GitHub URL (optional)">
+            <button type="submit">Add Project</button>
+        </form>
+        <a href="@routes.AdminController.dashboard()">Back to Dashboard</a>
+    </div>
+    <script src="@routes.Assets.versioned(" js/script.js")"></script>
+</body>
+
+</html>

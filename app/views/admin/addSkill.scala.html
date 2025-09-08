@@ -1,0 +1,28 @@
+@()
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Skill - Admin</title>
+    <link rel="stylesheet" href="@routes.Assets.versioned(" css/style.css")">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Add New Skill</h2>
+        <!-- Error messages will be handled by controller redirects -->
+        <form action="@routes.SkillController.addSkill()" method="post" class="contact-form">
+            <input type="text" name="name" placeholder="Skill Name" required>
+            <input type="text" name="iconPath" placeholder="Icon Path (e.g., assets/java.png)">
+            <input type="number" name="percentage" placeholder="Percentage (0-100)" min="0" max="100" required>
+            <button type="submit">Add Skill</button>
+        </form>
+        <a href="@routes.AdminController.dashboard()">Back to Dashboard</a>
+    </div>
+    <script src="@routes.Assets.versioned(" js/script.js")"></script>
+</body>
+
+</html>

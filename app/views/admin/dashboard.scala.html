@@ -1,0 +1,27 @@
+@()
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Portfolio</title>
+    <link rel="stylesheet" href="@routes.Assets.versioned(" css/style.css")">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Admin Dashboard</h2>
+        <!-- Success messages will be handled by controller redirects -->
+        <div class="admin-menu">
+            <a href="@routes.SkillController.addSkillPage()" class="cta-btn">Add Skill</a>
+            <a href="@routes.ProjectController.addProjectPage()" class="cta-btn">Add Project</a>
+            <a href="@routes.AdminController.logout()" class="cta-btn">Logout</a>
+        </div>
+        <a href="@routes.HomeController.index()">Back to Portfolio</a>
+    </div>
+    <script src="@routes.Assets.versioned(" js/script.js")"></script>
+</body>
+
+</html>
